@@ -1,7 +1,7 @@
 import { UnitInstance, StatusMap } from './UnitInstance';
 import { EnemyData, getEnemy } from '../data/EnemyData';
 import { HexCoord, hexNeighbors, hexDistance } from './Hex';
-import { GameManager } from '../GameManager';
+import { RunContext } from '../RunContext';
 import { SYNERGIES } from './Synergy';
 
 const SYNERGY_LOOKUP: Record<string, { check: (units: UnitInstance[]) => boolean }> = {};
@@ -369,6 +369,6 @@ export class BattleState {
   }
 
   private hasTrinket(id: string): boolean {
-    return GameManager.run ? GameManager.run.inventory.trinkets.includes(id) : false;
+    return RunContext.run ? RunContext.run.inventory.trinkets.includes(id) : false;
   }
 }

@@ -4,6 +4,7 @@ import { UnitInstance } from './model/UnitInstance';
 import { UnitData } from './data/UnitData';
 import { BattleResult } from './model/BattleState';
 import { HexCoord } from './model/Hex';
+import { RunContext } from './RunContext';
 import { newUid } from './Util';
 
 export interface PendingBattle {
@@ -21,7 +22,8 @@ export interface PendingReward {
 }
 
 export class GameManager {
-  static run: RunState | null = null;
+  static get run(): RunState | null { return RunContext.run as RunState | null; }
+  static set run(value: RunState | null) { RunContext.run = value; }
   static pendingBattle: PendingBattle | null = null;
   static pendingReward: PendingReward | null = null;
   static lastBattleResult: BattleResult | null = null;

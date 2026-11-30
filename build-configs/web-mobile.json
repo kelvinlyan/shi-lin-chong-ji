@@ -1,0 +1,78 @@
+{
+  "__version__": "1.3.9",
+  "buildMode": "normal",
+  "buildPath": "project://build",
+  "debug": false,
+  "designResolution": {
+    "fitHeight": true,
+    "fitWidth": true,
+    "height": 720,
+    "width": 1280
+  },
+  "inlineEnum": true,
+  "mainBundleCompressionType": "merge_all_json",
+  "mainBundleIsRemote": false,
+  "md5Cache": true,
+  "name": "蚀林虫记",
+  "outputName": "web-mobile",
+  "packages": {
+    "web-mobile": {
+      "embedWebDebugger": false,
+      "orientation": "landscape",
+      "polyfills": {
+        "asyncFunctions": true,
+        "coreJs": false
+      },
+      "useWebGPU": false
+    }
+  },
+  "platform": "web-mobile",
+  "scenes": [
+    {
+      "url": "db://assets/scenes/title.scene",
+      "uuid": "2e10b16a-baf2-4caa-abd8-99d308fc25a9"
+    },
+    {
+      "url": "db://assets/scenes/clan-select.scene",
+      "uuid": "9da01faa-dfb0-4260-8182-becb67c19e10"
+    },
+    {
+      "url": "db://assets/scenes/map.scene",
+      "uuid": "01e62a42-783f-4205-a3f3-17b57420e623"
+    },
+    {
+      "url": "db://assets/scenes/prep.scene",
+      "uuid": "d25842bc-2c47-4f40-84d8-593adb7e4ca0"
+    },
+    {
+      "url": "db://assets/scenes/battle.scene",
+      "uuid": "3d28d426-760f-4a75-9f18-60f6f28ef23c"
+    },
+    {
+      "url": "db://assets/scenes/shop.scene",
+      "uuid": "53e48e96-5e91-4b4e-93f3-2bf1d167ebad"
+    },
+    {
+      "url": "db://assets/scenes/rest.scene",
+      "uuid": "a7bc5bc6-a292-4136-8299-3ae0bcdf66c6"
+    },
+    {
+      "url": "db://assets/scenes/reward.scene",
+      "uuid": "8b7ef704-afc3-4f95-9295-4a14b7da5635"
+    },
+    {
+      "url": "db://assets/scenes/equip.scene",
+      "uuid": "709a2823-24fd-454e-b2bf-54565579d617"
+    },
+    {
+      "url": "db://assets/scenes/end.scene",
+      "uuid": "2a30c220-eb08-482c-b50d-e8f2ee31a981"
+    }
+  ],
+  "server": "",
+  "sourceMaps": false,
+  "startScene": "2e10b16a-baf2-4caa-abd8-99d308fc25a9",
+  "taskName": "web-mobile",
+  "useBuiltinServer": false,
+  "useSplashScreen": true
+}

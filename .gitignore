@@ -1,1 +1,7 @@
-"library/\ntemp/\nbuild/\nprofiles/\nlocal/\n*.log\nnode_modules/"
+library/
+temp/
+build/
+profiles/
+local/
+*.log
+node_modules/

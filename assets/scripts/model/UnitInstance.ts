@@ -1,7 +1,7 @@
 import { newUid } from '../Util';
 import { UnitData } from '../data/UnitData';
 import { getItem } from '../data/ItemData';
-import { GameManager } from '../GameManager';
+import { RunContext } from '../RunContext';
 
 export interface StatusMap {
   poison: number;
@@ -64,7 +64,7 @@ export class UnitInstance {
   }
 
   refreshStats() {
-    const run = GameManager.run;
+    const run = RunContext.run;
     let hpBonus = 0;
     let atkBonus = 0;
     let rangeBonus = 0;

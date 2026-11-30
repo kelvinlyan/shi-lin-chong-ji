@@ -1,18 +1,11 @@
 {
+  /* Base configuration. Do not edit this field. */
+  "extends": "./temp/tsconfig.cocos.json",
+
+  /* Add your custom configuration here. */
   "compilerOptions": {
-    "target": "ES2020",
-    "module": "ESNext",
-    "lib": [
-      "ES2020"
-    ],
-    "experimentalDecorators": true,
-    "emitDecoratorMetadata": true,
-    "skipLibCheck": true,
     "strict": true,
-    "esModuleInterop": true,
-    "moduleResolution": "node"
-  },
-  "include": [
-    "assets/**/*.ts"
-  ]
+    "skipLibCheck": true,
+    "noFallthroughCasesInSwitch": true
+  }
 }
