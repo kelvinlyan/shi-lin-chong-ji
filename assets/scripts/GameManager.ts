@@ -3,14 +3,15 @@ import { RunState } from './model/RunState';
 import { UnitInstance } from './model/UnitInstance';
 import { UnitData } from './data/UnitData';
 import { BattleResult } from './model/BattleState';
+import { HexCoord } from './model/Hex';
 import { newUid } from './Util';
 
 export interface PendingBattle {
   enemyDataIds: string[];
   nectarReward: number;
   isBoss: boolean;
-  fieldedUnits?: import('./model/UnitInstance').UnitInstance[];
-  fieldedPositions?: import('./model/Hex').HexCoord[];
+  fieldedUnits?: UnitInstance[];
+  fieldedPositions?: HexCoord[];
 }
 
 export interface PendingReward {

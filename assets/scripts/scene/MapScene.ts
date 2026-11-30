@@ -2,6 +2,7 @@ import { _decorator, Component, Node, Color, Vec2, Graphics, Label, UITransform 
 import { UIFactory } from '../ui/UIFactory';
 import { GameManager } from '../GameManager';
 import { makeBossEncounter, makeEliteEncounter, makeNormalEncounter } from '../data/EnemyData';
+import { MapNode } from '../model/MapGenerator';
 
 const { ccclass } = _decorator;
 
@@ -98,7 +99,7 @@ export class MapScene extends Component {
     }
   }
 
-  private onNodeSelected(node: import('../model/MapGenerator').MapNode) {
+  private onNodeSelected(node: MapNode) {
     const run = GameManager.run!;
     run.currentNodeId = node.id;
     node.visited = true;

@@ -1,14 +1,14 @@
 import { _decorator, Component, Node, Color, Vec2, Label } from 'cc';
 import { UIFactory } from '../ui/UIFactory';
 import { GameManager } from '../GameManager';
-import { getItem } from '../data/ItemData';
+import { getItem, ItemData } from '../data/ItemData';
 import { UnitInstance } from '../model/UnitInstance';
 
 const { ccclass } = _decorator;
 
 @ccclass('EquipScene')
 export class EquipScene extends Component {
-  private selectedEquip: import('../data/ItemData').ItemData | null = null;
+  private selectedEquip: ItemData | null = null;
   private infoLabel!: Node;
 
   onLoad() {
